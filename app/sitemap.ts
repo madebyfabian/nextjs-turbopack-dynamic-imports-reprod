@@ -1,9 +1,9 @@
 import { MetadataRoute } from 'next'
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-	const path = atob('L1tsb2NhbGVd') // = '/[locale]'
+	const path = atob('W2xvY2FsZV0=') // = '[locale]' (without the leading slash)
 
-	await import(`.${path}/page`)
+	await import(`./${path}/page`) // add the leading slash statically.
 
 	return []
 }
